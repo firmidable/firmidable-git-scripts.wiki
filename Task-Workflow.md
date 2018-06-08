@@ -1,6 +1,8 @@
 ## Workflow Usage
 This workflow is to show how to complete a task using the shell scripts. This should be done for every task.
 
+This should be run by the individual user
+
 ***
 
 ## Workflow Steps
