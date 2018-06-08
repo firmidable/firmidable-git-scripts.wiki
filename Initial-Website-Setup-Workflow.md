@@ -1,6 +1,8 @@
 ## Workflow Usage
 This workflow is to show how to create a new dev site using the git scripts.
 
+This should be run by the account user.
+
 ***
 
 ## Workflow Steps
